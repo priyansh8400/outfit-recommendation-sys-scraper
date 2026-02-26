@@ -1,0 +1,31 @@
+{
+  "name": "outfit-recommendation-sys-scraper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "scrape": "node src/index.js scrape",
+    "normalize": "node src/index.js normalize",
+    "pipeline": "node src/index.js pipeline",
+    "db:push": "npx prisma db push",
+    "db:generate": "npx prisma generate",
+    "db:studio": "npx prisma studio"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "6.19.2",
+    "axios": "^1.13.5",
+    "bullmq": "^5.70.1",
+    "cheerio": "^1.2.0",
+    "dotenv": "^17.3.1",
+    "ioredis": "^5.9.3",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "prisma": "6.19.2",
+    "puppeteer": "^24.37.5"
+  }
+}
